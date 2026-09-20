@@ -7,4 +7,3 @@ export default defineConfig([
   ...nextTs,
   globalIgnores([".next/**", "node_modules/**", "install.ps1"]),
 ]);
-
